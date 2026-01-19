@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: auto;
+            background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN4VrKyJEL1SL4DS0Hc8Cmb6KCR91497nL9w&s");
+            background-size: cover;
+            background-attachment: fixed;
+        }
+        .parent-form{
+            width: 30%;
+            margin: 35%;
+            background-color: 1px solid white;
+            margin-top: 5%;
+            padding: 20px;
+            
+        }
+        .parent-form h2{
+            font-size: 2rem;
+            text-align: center;
+            color: black;
+            font-family: sans-serif;
+        }
+    .form-field{
+        margin-bottom: 10px;
+    }
+    .form-field input{
+        padding: 10px;
+        width: 90%;
+        font-size: 1rem;
+        
+    }
+        .form-dropdown select{
+            padding: 8px;
+            width: 95.7%;
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+      .parent-form button{
+        background-color: green;
+        padding: 8px;
+        color: white;
+        font-size: 1rem;
+        width: 20%;
+        font-size: 1rem;
+        border: 0px;
+        border-radius: 10px;
+        
+    }
+    .txt{
+        color: red;
+    }
+    </style>
+</head>
+<body>
+    <form class="parent-form" action="https://www.google.com">
+        <h2>Register</h2>
+        <div class="form-field">
+    <input type="text" placeholder="Enter your name" name="first name">
+     </div>
+     <div class="form-field">
+     <input type="email" placeholder="Enter your email" name="email">
+     </div>
+     <div class="form-field">
+     <input type="password" placeholder="Enter your password" name="password">
+     </div>
+     <div class="form-dropdown">
+     <select name="city">
+        <option value="">Select the city</option>
+        <option value="vij">vij</option>
+        <option value="hyd">hyd</option>
+        <option value="elr">elr</option>
+        <option value="nlr">nlr</option>
+     </select>
+     </div>
+     <div>
+    <button>Submit</button>
+    </div>
+    
+    <marquee class="txt">
+    <p> Thank You for registration</p>
+    </marquee>
+    </form>
+</body>
+</html>
